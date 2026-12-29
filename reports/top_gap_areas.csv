@@ -1,0 +1,9 @@
+rank,area_id,area_name,zone_type,demand_signal,competitor_branches,households,gap_score
+1,A32,Coppercross,suburban,69.3,0,3461,69.3
+2,A08,Ashbank,inner_residential,66.5,0,6701,66.5
+3,A10,Willowgreen,inner_residential,62.4,0,5272,62.4
+4,A38,Copperwood,suburban,60.9,0,3770,60.9
+5,A47,Willowcross,outer_edge,60.5,0,4817,60.5
+6,A44,Harbourford,outer_edge,90.6,1,7690,45.3
+7,A15,Greywood,inner_residential,90.5,1,6573,45.2
+8,A09,Millwood,inner_residential,75.2,1,7810,37.6
